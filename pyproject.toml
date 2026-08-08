@@ -1,0 +1,13 @@
+[project]
+name = "news-getter"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "bs4>=0.0.2",
+    "dotenv>=0.9.9",
+    "httpx[http2]>=0.28.1",
+    "huggingface-hub>=1.26.0",
+    "lxml>=6.1.1",
+]

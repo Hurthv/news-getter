@@ -1,0 +1,30 @@
+{
+    "ru": {
+        "menu": "\nВыбирайте нужное вам действие (напишите цифру и нажмите Enter)\n1. Проанализировать новости из json базы\n2. Посмотреть настройки переменных скрипта\n3. О разработчике\n4. Выход\n",
+        "prompt": "Выберите действие: ",
+        "action_1": "Старт сбора новостей и анализа...",
+        "sending": "\nОтправка пачки новостей в нейросеть...",
+        "paused": "Сбор новостей приостанавливается",
+        "action_3": "Разработчик: hurthv",
+        "wrong_action": "Вы указали неправильное действие, пожалуйста повторите попытку",
+        "exit_msg": "\nВы принудительно вышли из меню",
+        "llm_res": "Новость и ссылка к новости",
+        "llm_mess": "Вот список новостей для анализа",
+        "llm_answer": "Ответ ИИ",
+        "llm_error": "Ошибка ИИ"
+    },
+    "en": {
+        "menu": "\nChoose the action you need (type the number and press Enter)\n1. Analyze news from json database\n2. View script variable settings\n3. About developer\n4. Exit\n",
+        "prompt": "Select action: ",
+        "action_1": "Starting news collection and analysis...",
+        "sending": "\nSending news batch to LLM...",
+        "paused": "News collection is paused",
+        "action_3": "Developer: hurthv",
+        "wrong_action": "You specified an incorrect action, please try again",
+        "exit_msg": "\nYou forced exit from the menu",
+        "llm_res": "News item and link",
+        "llm_mess": "Here is the list of news items for analysis",
+        "llm_answer": "AI response",
+        "llm_error": "AI error"
+    }
+}
