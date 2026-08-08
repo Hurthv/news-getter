@@ -49,7 +49,7 @@ python main.py
 ### Configuration
 Create a `.env` file in the root directory:
 ```env
-HUGGINGFACE_API_TOKEN=your_actual_token_here
+HF_TOKEN=your_actual_token_here
 ```
 
 ---
@@ -99,5 +99,5 @@ python main.py
 ### Настройка
 Создайте файл `.env` в корневой директории проекта:
 ```env
-HUGGINGFACE_API_TOKEN=ваш_токен_здесь
+HF_TOKEN=ваш_токен_здесь
 ```
